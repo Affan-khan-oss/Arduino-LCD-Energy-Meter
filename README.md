@@ -11,7 +11,7 @@ The system also includes battery protection, AC overload detection, AC status co
 
 ---
 
-## Project Overview
+## Project Overview.
 
 The system continuously reads voltage and current inputs through the Arduino's analog pins, converts the ADC readings into electrical values, calculates panel power and energy, and displays the information on a 16×2 LCD.
 
